@@ -9,7 +9,7 @@
                 </div>
                 <div class="col-md-6 text-center text-md-end">
                     <span class="badge bg-secondary bg-opacity-25 text-light fw-normal border border-secondary border-opacity-50 px-3 py-2">
-                        <i class="fa-solid fa-user me-1"></i> Daniel Alejandro Juárez García
+                        <i class="fa-solid fa-user me-1"></i>
                     </span>
                 </div>
             </div>

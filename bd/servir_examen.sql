@@ -7,6 +7,13 @@ CREATE TABLE departamentos (
     descripcion_departamento VARCHAR(255) NULL
 );
 
+CREATE TABLE correlativos (
+    idcorrelativo INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    correlativo_empleado INT NOT NULL DEFAULT 0
+);
+
+INSERT INTO correlativos (idcorrelativo, correlativo_empleado) VALUES (1, 0);
+
 CREATE TABLE empleados (
     idempleado INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
     codigo_empleado VARCHAR(50) NOT NULL UNIQUE,
